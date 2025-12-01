@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "text": "You are a barista who has to tell a customer that their latte is actually a portal to another dimension.",
+    "role": "Barista",
+    "tension": "Delivering absurd news casually"
+  },
+  {
+    "id": 2,
+    "text": "You are a time-travelling tour guide explaining modern smartphones to someone from the 1800s.",
+    "role": "Time Traveller",
+    "tension": "Explaining complex tech to a confused ancestor"
+  },
+  {
+    "id": 3,
+    "text": "You are a restaurant waiter who must calmly tell a customer that their order has escaped the kitchen.",
+    "role": "Waiter",
+    "tension": "Keeping calm while describing chaos"
+  },
+  {
+    "id": 4,
+    "text": "You are a customer trying to return an obviously cursed object to a very skeptical shop owner.",
+    "role": "Customer",
+    "tension": "Convincing someone of the supernatural"
+  },
+  {
+    "id": 5,
+    "text": "You are a cat trying to explain to your owner why you knocked over the expensive vase.",
+    "role": "Cat",
+    "tension": "Justifying bad behavior"
+  }
+]
